@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+tmp/
+pages/
+verify_pages/
+*.pdf
+*.png
+*.csv
+*.json
+!examples/**/*.json
